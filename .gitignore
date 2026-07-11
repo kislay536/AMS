@@ -1,0 +1,11 @@
+results/
+__pycache__/
+*.pyc
+*.o
+kernels/agentperf_main
+# large Firecracker artifacts (re-fetch with firecracker/setup_firecracker.sh)
+firecracker/vmlinux
+firecracker/rootfs.squashfs
+firecracker/firecracker
+firecracker/*.tgz
+/tmp/fc_*

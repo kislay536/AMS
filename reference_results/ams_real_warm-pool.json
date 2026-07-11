@@ -1,0 +1,30 @@
+{
+  "backend": "ams::warm-pool",
+  "platform": "agent=real,pool=3",
+  "trajectory": "ams-tasks",
+  "concurrency": 1,
+  "isolation": "docker",
+  "strategy": "warm-pool",
+  "agent": "real",
+  "pool_k": 3,
+  "tool_calls": 3,
+  "gpu_idle_pct": 33.1,
+  "warm_hit_rate": 0.333,
+  "mean_inpath_coldstart_ms": 42.6,
+  "tool_latency_ms": {
+    "p50": 127.76,
+    "p95": 127.81,
+    "p99": 127.81,
+    "mean": 106.5,
+    "min": 63.93,
+    "n": 3
+  },
+  "task_time_s": 2.94,
+  "pool_mem_mb": 1.6,
+  "predictor": null,
+  "gpu_util": {
+    "gpu_util_mean": 24.2,
+    "gpu_idle_sampled_pct": 48.8,
+    "n_samples": 43
+  }
+}

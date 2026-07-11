@@ -1,0 +1,31 @@
+{
+  "backend": "ams::ams:early",
+  "platform": "agent=mock,pool=2",
+  "trajectory": "ams-tasks",
+  "concurrency": 1,
+  "isolation": "docker",
+  "strategy": "ams:early",
+  "agent": "mock",
+  "pool_k": 2,
+  "tool_calls": 40,
+  "gpu_idle_pct": 23.8,
+  "warm_hit_rate": 1.0,
+  "mean_inpath_coldstart_ms": 0.0,
+  "tool_latency_ms": {
+    "p50": 64.04,
+    "p95": 164.33,
+    "p99": 164.4,
+    "mean": 94.0795,
+    "min": 63.9,
+    "n": 40
+  },
+  "task_time_s": 15.79,
+  "pool_mem_mb": 1.9,
+  "predictor": {
+    "mode": "early",
+    "predictions": 40,
+    "predictor_hit_rate": 1.0,
+    "prewarms": 40
+  },
+  "gpu_util": null
+}

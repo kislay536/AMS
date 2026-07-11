@@ -1,0 +1,35 @@
+{
+  "backend": "ams::ams:early",
+  "platform": "agent=real,pool=3",
+  "trajectory": "ams-tasks",
+  "concurrency": 1,
+  "isolation": "docker",
+  "strategy": "ams:early",
+  "agent": "real",
+  "pool_k": 3,
+  "tool_calls": 20,
+  "gpu_idle_pct": 28.8,
+  "warm_hit_rate": 1.0,
+  "mean_inpath_coldstart_ms": 2.54,
+  "tool_latency_ms": {
+    "p50": 64.02,
+    "p95": 164.16,
+    "p99": 198.04,
+    "mean": 106.5215,
+    "min": 63.8,
+    "n": 20
+  },
+  "task_time_s": 9.39,
+  "pool_mem_mb": 1.4,
+  "predictor": {
+    "mode": "early",
+    "predictions": 20,
+    "predictor_hit_rate": 1.0,
+    "prewarms": 20
+  },
+  "gpu_util": {
+    "gpu_util_mean": 25.4,
+    "gpu_idle_sampled_pct": 36.5,
+    "n_samples": 137
+  }
+}

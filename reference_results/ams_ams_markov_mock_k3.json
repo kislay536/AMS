@@ -1,0 +1,31 @@
+{
+  "backend": "ams::ams:markov",
+  "platform": "agent=mock,pool=3",
+  "trajectory": "ams-tasks",
+  "concurrency": 1,
+  "isolation": "docker",
+  "strategy": "ams:markov",
+  "agent": "mock",
+  "pool_k": 3,
+  "tool_calls": 40,
+  "gpu_idle_pct": 28.7,
+  "warm_hit_rate": 0.575,
+  "mean_inpath_coldstart_ms": 27.21,
+  "tool_latency_ms": {
+    "p50": 127.96,
+    "p95": 228.04,
+    "p99": 228.17,
+    "mean": 121.259,
+    "min": 63.92,
+    "n": 40
+  },
+  "task_time_s": 16.87,
+  "pool_mem_mb": -1,
+  "predictor": {
+    "mode": "markov",
+    "predictions": 39,
+    "predictor_hit_rate": 0.275,
+    "prewarms": 39
+  },
+  "gpu_util": null
+}

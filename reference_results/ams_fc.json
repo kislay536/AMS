@@ -1,0 +1,15 @@
+{
+  "substrate": "firecracker",
+  "cold_boot_ms": 744.7,
+  "snapshot_create_ms": 119.3,
+  "cold": {
+    "gpu_idle_pct": 70.3,
+    "mean_provision_ms": 709.9
+  },
+  "ams": {
+    "gpu_idle_pct": 0.0,
+    "mean_provision_ms": 0.0
+  },
+  "decode_ms": 300.0,
+  "steps": 5
+}

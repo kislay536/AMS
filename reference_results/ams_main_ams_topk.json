@@ -1,0 +1,31 @@
+{
+  "backend": "ams::ams:topk",
+  "platform": "agent=mock,pool=3",
+  "trajectory": "ams-tasks",
+  "concurrency": 1,
+  "isolation": "docker",
+  "strategy": "ams:topk",
+  "agent": "mock",
+  "pool_k": 3,
+  "tool_calls": 80,
+  "gpu_idle_pct": 27.2,
+  "warm_hit_rate": 0.738,
+  "mean_inpath_coldstart_ms": 16.8,
+  "tool_latency_ms": {
+    "p50": 127.78,
+    "p95": 214.24,
+    "p99": 228.52,
+    "mean": 112.11,
+    "min": 63.85,
+    "n": 80
+  },
+  "task_time_s": 33.02,
+  "pool_mem_mb": 1.6,
+  "predictor": {
+    "mode": "topk",
+    "predictions": 79,
+    "predictor_hit_rate": 0.362,
+    "prewarms": 157
+  },
+  "gpu_util": null
+}
